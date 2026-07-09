@@ -1,0 +1,26 @@
+{
+  "name": "mini-agent-issue",
+  "version": "0.3.0",
+  "private": false,
+  "description": "A Cloudflare-native issue tracker with Markdown, D1/R2 storage, and MCP tools for AI agents.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "install:all": "npm --prefix worker install && npm --prefix web install",
+    "typecheck": "npm --prefix worker run typecheck && npm --prefix web run build",
+    "build": "npm --prefix web run build",
+    "deploy:worker": "npm --prefix worker run deploy",
+    "deploy:web": "npm --prefix web run deploy"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "pages",
+    "d1",
+    "r2",
+    "mcp",
+    "issue-tracker",
+    "markdown",
+    "agent"
+  ]
+}

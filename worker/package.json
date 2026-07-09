@@ -1,0 +1,24 @@
+{
+  "name": "mini-agent-issue-worker",
+  "version": "0.3.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "dev:remote": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:apply": "wrangler d1 execute mini-agent-issue --file=./migrations/0001_init.sql --remote",
+    "db:apply:local": "wrangler d1 execute mini-agent-issue --file=./migrations/0001_init.sql --local"
+  },
+  "dependencies": {
+    "hono": "^4.6.0",
+    "mini-agent-issue": "file:.."
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.5.4",
+    "wrangler": "^3.90.0"
+  },
+  "description": "Cloudflare Worker API and MCP server for Mini Agent Issue"
+}
